@@ -16,7 +16,7 @@ banish
 
 escape C-o
 
-bind a exec exec ratdate
+bind a exec exec /bin/sh /usr/share/ratpoison/ratdate.sh
 bind B exec exec firejail firefox
 bind b banishrel
 bind c exec exec st -f '-*-terminus-*-*-*-*-16-*-*-*-*-*-*-*'
