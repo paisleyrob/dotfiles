@@ -50,6 +50,10 @@ relpath() {
 	fi
 }
 
+if [ -e "$HOME/.bash_profile" ]; then
+	echo "$(colorize setaf 1)WARNING: $HOME/.bash_profile exists$(colorize sgr0)"
+fi
+
 for exe in ${EXECUTABLES}; do
 	printf "Validating presence of %-40s" "${exe} ..."
 	location=$(command -v ${exe}) || :
