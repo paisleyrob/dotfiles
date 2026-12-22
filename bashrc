@@ -3,7 +3,7 @@
 [ -z "$PS1" ] && return
 
 unalias -a
-alias ll='ls -Al --color=auto'
+alias ll='ls -Al'
 set -o vi
 
 HISTCONTROL=ignoredups
