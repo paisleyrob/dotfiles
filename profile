@@ -8,10 +8,7 @@ addPath() {
 # Warning about PATH being the search path
 # shellcheck disable=SC2123
 PATH=""
-for i in bin tool/bin tool/sbin; do
-	addPath "$HOME"/"$i"
-done
-for base in /usr/local /usr/X11R6 /usr ""; do
+for base in "$HOME/work/tool" "$HOME/.local" /usr/local /usr/X11R6 /usr ""; do
 	for d in bin sbin; do
 		addPath "$base"/"$d"
 	done
