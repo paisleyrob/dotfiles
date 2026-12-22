@@ -21,7 +21,9 @@ bind B exec exec firejail firefox
 bind b banishrel
 bind c exec exec st -f '-*-terminus-*-*-*-*-16-*-*-*-*-*-*-*'
 bind C exec exec st -f '-*-terminus-*-*-*-*-32-*-*-*-*-*-*-*'
+bind h prevscreen
 bind j nextscreen
+bind l nextscreen
 bind v ratclick 2
 bind x exec exec xsecurelock
 bind X exec exec xtrlock
