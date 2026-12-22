@@ -4,7 +4,7 @@ set -e
 SCRIPT=$(readlink -f "$0" 2>/dev/null || echo "${PWD}/$0")
 SCRIPT_DIR=$(dirname "$SCRIPT")
 TPUT=$(command -v tput)
-FILES="Xmodmap bashrc profile ratpoisonrc screenrc tmux.conf vim vimrc"
+FILES="Xmodmap bashrc profile ratpoisonrc screenrc tmux.conf vimrc"
 EXECUTABLES="acpi ratpoison screen st stow vim wmname xset xsetroot xterm xtrlock"
 
 if [ "${PWD}" != "${HOME}" ]; then
