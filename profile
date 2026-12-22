@@ -5,6 +5,7 @@ addPath() {
 		PATH="$PATH:$1"
 	fi
 }
+# Warning about PATH being the search path
 # shellcheck disable=SC2123
 PATH=""
 for i in bin tool/bin tool/sbin; do
